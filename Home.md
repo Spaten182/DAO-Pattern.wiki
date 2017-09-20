@@ -1,1 +1,1 @@
-Welcome to the DAO-Pattern wiki!
+![](http://i64.tinypic.com/2h32aah.png)
